@@ -1,0 +1,9 @@
+a) URL: Um código que localiza e identifica um recurso na internet, como um site, por exemplo.
+
+b) HTTP: O HTTP tem a função de facilitar o envio e recebimento de mensagens entre computadores, essas mensagens são enviadas através de pacotes, oque permite que essas mensagens sejam enviadas de um jeito seguro e confiável.
+
+c) TCP: É oque garante a entrega confiável das mensagens ao destino delas.
+
+d) IP: É por onde o site é realmente reconhecido, é uma sequencia única de números que localiza cada dispositivo conectado a internet, com esses números é criado um endereço exclusivo  para localizar cada um desses dispositivos, a rede não é capaz de ler uma sequencia de palavras como o nome de um site, por isso precisamos do DNS
+
+e) DNS: É oque nos possibilita localizar um site através de um atalho dado a ele e não pelo IP, o DNS é como um "apelido" ao IP, o verdadeiro endereço do site "www.youtube.com" na verdade é uma sequencia de números que é traduzida pelo DNS para ser reconhecido como "youtube"
